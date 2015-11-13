@@ -8,8 +8,6 @@
 " target="_blank"><img src="http://img.youtube.com/vi/kd1O4eFoLsk/0.jpg" 
 alt="Quick demo of the hackathon project." border="10" /></a>
 
-We are Chet, Kesav and Chris.
-
 We won grand prize for this project at [SDHacks](http://sdhacks.io) this fall. This is a supplementary blog because our [Devpost](http://devpost.com/software/sns) page is a bit sparse. Also it was so hard for us to find information on the topic that we felt we might as share everything we learned for anyone coming after us.
 
 We built a swipeless magnetic-card payment system that doesn't rely on NFC. (Read _DIY Samsung Pay_)
@@ -47,7 +45,9 @@ Don't be naughty, this is for educational purposes only.
 
 # Built By
 *Chet Lemon*: [Github](https://github.com/clemon/) [LinkedIn](https://www.linkedin.com/in/chetjlemon)
+
 *Kesav Mulakaluri*: [Github](https://github.com/kesavm/) [LinkedIn](https://www.linkedin.com/in/kesav-mulakaluri-76151a66)
+
 *Chris Zelazo*: [Github](https://github.com/chriszelazo/) [LinkedIn](https://www.linkedin.com/in/chriszelazo
 )
 
