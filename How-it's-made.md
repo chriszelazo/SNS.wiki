@@ -45,6 +45,12 @@ Now using our iOS app, you can tap on the card you just created and it will play
 
 Don't be naughty, this is for educational purposes only. 
 
+# Built By
+*Chet Lemon*: [Github](https://github.com/clemon/) [LinkedIn](https://www.linkedin.com/in/chetjlemon)
+*Kesav Mulakaluri*: [Github](https://github.com/kesavm/) [LinkedIn](https://www.linkedin.com/in/kesav-mulakaluri-76151a66)
+*Chris Zelazo*: [Github](https://github.com/chriszelazo/) [LinkedIn](https://www.linkedin.com/in/chriszelazo
+)
+
 Todo:
 * Talk about card track information
 * Talk about how we encode and decode this card info on either end
