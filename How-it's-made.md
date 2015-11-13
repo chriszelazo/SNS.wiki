@@ -1,4 +1,4 @@
-# SNS Payments
+SNS Payments
 _Swiper No Swiping_
 ---
 
