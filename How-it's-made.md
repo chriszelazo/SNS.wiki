@@ -1,6 +1,6 @@
 SNS Payments
 _Swiper No Swiping_
----
+====
 
 ## Demo
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=kd1O4eFoLsk
