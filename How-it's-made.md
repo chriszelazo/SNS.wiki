@@ -19,7 +19,7 @@ We love Apple Pay but around us, that limits us mostly to Walgreen's purchases. 
 We also wanted to see if we could improve on some basic projects such as [these](http://www.instructables.com/id/Magnetic-stripe-card-spoofer/?ALLSTEPS) but somehow make them completely contact-less.
 
 ## What it does
-Simulates the swipe of a magnetic stip card, without the use of NFC, such that it is compatible with any existing card swipe reader.
+Simulates the swipe of a magnetic strip card, without the use of NFC, such that it is compatible with any existing card swipe reader.
 
 ## How credit cards work
 
