@@ -1,5 +1,5 @@
 #SNS Payments 
-####_Swiper No Swiping_
+`<p><i>Swiper No Swiping</i></p>`
 ====
 
 ## Demo
