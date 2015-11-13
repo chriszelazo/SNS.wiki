@@ -22,8 +22,21 @@ Simulates the swipe of a magnetic strip card, without the use of NFC, such that 
 
 ## How credit cards work
 
+## How information is encoded on magstripes
+Magstripes are made up of many little bar magnets held together in a thin plastic film. They (generally) contain 3 different "tracks". Each track holds a different amount alphanumeric information and are used for different purposes.
 
-## How it works
+* Track 1 (IATA): 
+"International Air Transport Association" stores more information than Track 2, and contains the cardholder's name as well as account number and other discretionary data. This track is sometimes used by the airlines when securing reservations with a credit card.
+
+* Track 2 (ABA): 
+"American Banking Association" is currently most commonly used, though credit card companies have been pushing for everyone to move to Track 1. This is the track that is read by ATMs and credit card checkers. The ABA designed the specifications of this track and all world banks must abide by it. It contains the cardholder's account, encrypted PIN, plus other discretionary data.
+
+[Source](http://www.acmetech.com/documentation/credit_cards/magstripe_track_format.html)
+
+_From [kjmagnetics.com](https://www.kjmagnetics.com/blog.asp?p=magnetic-stripes):_
+>There are actually three tracks, or stripes of data along the magnetic strip of a credit card.  The most common standard includes:
+
+## How SNS works
 * Magnetic card stripe information is encoded into an audio file.
 * Play the card audio out of the phone and through a small audio amplifier.
 * Send the output of the amplifier through an induction loop (small wire coil) to create a fluctuating magnetic field.
